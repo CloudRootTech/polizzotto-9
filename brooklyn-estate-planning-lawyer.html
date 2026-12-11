@@ -1,0 +1,317 @@
+
+<!DOCTYPE html>
+<html lang="en" class="text-center">
+<head>
+    <meta charset="utf-8">
+    <meta name="robots" content="index, follow">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+    <title>Polizzotto & Polizzotto | brooklyn estate planning lawyer</title>
+    <meta name="description" content="brooklyn estate planning lawyer">
+    <meta name="theme-color" content="#0d296b">
+    <link rel="icon" type="image/png" sizes="192x192" href="https://www.polizzotto.com/wp-content/themes/polizzotto/assets/favicon/favicon-96x96.png">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <meta property="og:title" content="Polizzotto & Polizzotto | brooklyn estate planning lawyer">
+    <meta property="og:description" content="brooklyn estate planning lawyer">
+    <meta property="og:image" content="project-media/110/polizz-1.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preload" as="image" href="project-media/110/polizz-1.jpg">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+    
+    
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.9.1/font/bootstrap-icons.css">
+
+    <style>
+    /* Ensure visually-hidden works even if Bootstrap CSS fails to load */
+    .visually-hidden { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+
+    :root {
+        --brand:#0d296b;
+        --brand-600:#0b235b;
+        --ink:#0f172a;
+        --surface:#f7f9fc;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+        margin-top: 0;
+        font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+        background-color: #0e0e0e;
+        color: var(--ink);
+    }
+
+    .hero-title, h1, h2, h3 {
+        font-family: "Playfair Display", serif;
+        letter-spacing: .2px;
+    }
+    .hero-title { font-size: clamp(2.6rem, 6vw, 4rem); }
+    h2 { font-size: clamp(1.6rem, 3.2vw, 2.2rem); }
+
+    a.inline-link { text-decoration: underline; text-underline-offset: 3px; }
+
+    #mainHeader {
+        position: fixed; top: 0; right: 0; left: 0; z-index: 2000;
+        background: rgba(13,41,107,0);
+        transition: background-color .3s ease, box-shadow .3s ease, backdrop-filter .3s ease, border-color .3s ease;
+        border-bottom: 1px solid transparent;
+    }
+    #mainHeader.scrolled {
+        background: rgba(13,41,107,.65);
+        box-shadow: 0 6px 18px rgba(0,0,0,.25);
+        backdrop-filter: saturate(140%) blur(10px);
+        border-bottom: 1px solid rgba(255,255,255,.18);
+    }
+
+    .hero-section { padding-top: 100px; position: relative; color: #fff; overflow: hidden; min-height: 400px; }
+    .hero-section::before {
+        content:""; position:absolute; inset:0;
+        background: radial-gradient(1200px 600px at 60% 20%, rgba(255,255,255,.07), transparent 60%),
+                   linear-gradient(to bottom, rgba(0,0,0,.32), rgba(0,0,0,.52));
+        pointer-events:none;
+    }
+    .hero-title { font-weight: 700; margin-bottom: .5rem; text-shadow: 0 2px 18px rgba(0,0,0,.28); }
+
+    .accent { position: relative; display: inline-block; padding-bottom: .25rem; }
+    .accent::after {
+        content: ""; position: absolute; left: 50%; transform: translateX(-50%); bottom: -12px;
+        width: 72px; height: 2px; border-radius: 999px;
+        background: linear-gradient(90deg, rgba(255,255,255,.0) 0%, #ffffff 50%, rgba(255,255,255,.0) 100%);
+        opacity: .95;
+    }
+    .accent-dark::after {
+        background: linear-gradient(90deg, rgba(13,41,107,0) 0%, var(--brand) 50%, rgba(13,41,107,0) 100%);
+    }
+
+    .section-wrap { padding: 2rem; position:relative; }
+    .section-inner { max-width: 70ch; margin: 0 auto; text-align: left; }
+    .prose p {
+        font-size: 1.05rem; line-height: 1.9; letter-spacing: .01em; margin-bottom: 1.15rem;
+        color: #0f0f10; text-align: justify;
+    }
+    .section-wrap:not(:first-child)::before {
+        content:""; position:absolute; top:-1.5rem; left:0; right:0; height:1px;
+        background: linear-gradient(90deg, transparent, rgba(13,41,107,.12), transparent);
+    }
+
+    .figure { border-radius: 1rem; overflow: hidden; box-shadow: 0 8px 22px rgba(0,0,0,.15); }
+    .figure img { display: block; width: 100%; height: auto; transition: transform .28s ease; }
+    .figure:hover img { transform: scale(1.015); }
+
+    .btn-ghost {
+        display: inline-flex; align-items: center; gap: .6rem;
+        padding: .68rem 1.15rem; border: 1px solid rgba(255,255,255,.85); color: #fff;
+        background: rgba(255,255,255,.085); border-radius: 999px;
+        backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+        box-shadow: 0 10px 28px rgba(0,0,0,.25); text-decoration: none; font-weight: 600; letter-spacing: .02em;
+        transition: transform .15s ease, background .25s ease, border-color .25s ease, box-shadow .25s ease;
+    }
+    .btn-ghost:hover { background: rgba(255,255,255,.15); border-color: #ffffff; transform: translateY(-1px); box-shadow: 0 12px 28px rgba(0,0,0,.32); }
+    .btn-ghost i { transition: transform .18s ease; }
+    .btn-ghost:hover i { transform: translateX(4px); }
+    .btn-ghost:focus-visible { outline: 2px solid #ffffff; outline-offset: 3px; }
+    .btn-ghost:active { transform: translateY(0); }
+
+    #mainHeader a { color:#fff; text-decoration:none; }
+
+    .header-icon {
+        display:inline-flex; align-items:center; justify-content:center;
+        width:40px; height:40px; border-radius:999px; margin-left:.5rem;
+        color:#fff; text-decoration:none; outline-offset:2px;
+    }
+    .header-icon i { font-size:1.5rem; line-height:1; }
+    .header-icon:focus-visible { outline:2px solid #fff; }
+    @media (hover:hover){ .header-icon:hover{ background: rgba(255,255,255,.12); } }
+
+    .reveal { opacity: 0; transform: translateY(12px); transition: opacity .55s ease, transform .55s ease; }
+    .reveal.visible { opacity: 1; transform: none; }
+
+    .footer-link { text-decoration: none; }
+    .footer-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+    footer { position: relative; background: #0c0c0c; }
+    footer::before {
+        content:""; position:absolute; top:0; left:0; right:0; height:2px;
+        background: linear-gradient(90deg, transparent, rgba(255,255,255,.22), transparent); opacity:.6;
+    }
+
+    a:focus-visible, button:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+
+    #services { scroll-margin-top: 110px; }
+
+    @media (prefers-reduced-motion: reduce) {
+        .reveal, .figure img, .btn-ghost, .accent::after { transition: none; animation: none; }
+        html { scroll-behavior: auto; }
+    }
+
+    #backToTop { position: fixed; right: 16px; bottom: 16px; z-index: 1040; display: none; }
+    </style>
+</head>
+<body class="bg-dark text-dark">
+
+    <header id="mainHeader" class="text-white py-3 d-flex align-items-center">
+        <div class="container d-flex justify-content-between align-items-center">
+            <h1 class="text-start mb-0">
+                <a href="#" class="text-white text-decoration-none" aria-label="brooklyn estate planning lawyer home">brooklyn estate planning lawyer</a>
+            </h1>
+            <div><a href="https://www.facebook.com/polizzottolaw/" class="header-icon" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i><span class="visually-hidden">Facebook</span></a><a href="https://www.instagram.com/polizzottolaw/" class="header-icon" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i><span class="visually-hidden">Instagram</span></a><a href="https://www.linkedin.com/company/polizzotto-&-polizzotto" class="header-icon" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i><span class="visually-hidden">LinkedIn</span></a></div>
+        </div>
+    </header>
+
+    <section class="hero-section"
+             style="background-image: url('project-media/110/polizz-1.jpg'); background-size: cover; background-position: center; height: 100vh; position: relative;">
+      <div class="container hero-content"
+           style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 1; color: white;">
+        <div class="d-flex flex-column align-items-center text-center">
+          <h2 class="hero-title accent mb-3">Polizzotto & Polizzotto</h2>
+          <a href="#services" class="btn-ghost" role="button" aria-label="Read more about services">
+            Read More <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <main style="background-color: #ffffff;">
+        <div class="container py-5" style="margin-top:0;">
+            <div id="services" class="row justify-content-center mb-5">
+                <div class="col-lg-10 col-xl-8">
+                    <div class="section-wrap reveal">
+                        <h2 class="mb-4 text-center text-capitalize" style="font-weight: 700; color:var(--brand);">
+                            <span class="accent accent-dark">Counsel For Brooklyn Household Assets</span>
+                        </h2>
+                        <div class="section-inner prose">
+                            <p>A coordinated review of personal and financial property is most effective when it begins with a clear picture of what a family owns, how each item is titled, and what obligations accompany it. <a href="https://sfo3.digitaloceanspaces.com/lawfirm/polizzotto-3/brooklyn-estate-planning-lawyer.html" class="inline-link">brooklyn estate planning lawyer</a> can help organize that review by examining real estate, financial accounts, insurance policies, business interests, and valuable personal property in one plan. Keeping an updated inventory, including account contacts and renewal dates, makes it easier to identify gaps and reduce confusion when circumstances change. brooklyn estate planning lawyer may also help distinguish assets that pass through beneficiary designations from those governed by other arrangements, so related instructions do not conflict.</p>
+                            <p>Good preparation also accounts for incapacity, relocation, changing relationships, and major purchases. A durable power of attorney, health care instructions, and carefully maintained account access can provide continuity without sacrificing privacy or control. brooklyn estate planning lawyer can explain how ownership records and beneficiary forms interact, while brooklyn estate planning lawyer can help create a process for reviewing arrangements after marriage, divorce, a birth, a death, or a substantial change in wealth. Periodic updates matter because an outdated form can undermine an otherwise thoughtful plan.</p>
+                            <p>Practical administration is easier when important information is both secure and accessible to the people who may need it. Families can use encrypted storage, written instructions, and a regular review calendar to keep records current without circulating sensitive details unnecessarily. brooklyn estate planning lawyer can support a tailored approach that reflects the family's priorities, the nature of its property, and the legal requirements that apply to each arrangement. Clear communication about goals and responsibilities can reduce avoidable disputes and make future decisions more orderly.</p>
+                            <figure class="figure mt-4">
+                                <img src="project-media/111/polizz-2.jpg" loading="lazy" decoding="async" alt="brooklyn estate planning lawyer image">
+                            </figure>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-10 col-xl-8">
+                    <div class="section-wrap reveal">
+                        <h2 class="mb-4 text-center text-capitalize" style="font-weight: 700; color: var(--brand);">
+                            <span class="accent accent-dark">Legal Guidance For Borough Homeowners</span>
+                        </h2>
+                        <div class="section-inner prose">
+                            <p>An effective personal plan should address periods when someone cannot make decisions independently. brooklyn estate planning lawyer can explain how a durable power of attorney, health care directive, and authorization for medical information fit together, while brooklyn estate planning lawyer can help adapt those documents to practical concerns such as temporary incapacity or an agent's inability to serve. The documents should state when authority begins, how it may be ended, and who steps in if the first choice is unavailable. Discussing these points in advance can spare relatives from making hurried decisions during a stressful event.</p>
+                            <div class="row align-items-center mb-4">
+                                <div class="col-md-6">
+                                    <p>Changes to the way a residence is owned can have consequences beyond the wording on a deed. brooklyn estate planning lawyer can assess whether joint ownership or a transfer option permitted by local law supports the intended outcome, and brooklyn estate planning lawyer can clarify what happens if one owner later wants to sell, refinance, or remove a name. Adding another person may affect control, creditor claims, public-benefit eligibility, or future tax reporting. Before any instrument is signed, confirm recording requirements and obtain a clear explanation of the rights created by the change.</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="ratio ratio-16x9 mx-auto" style="border-radius: 1rem; overflow: hidden; box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);">
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                            <p>Digital access deserves the same care as paper documents. brooklyn estate planning lawyer can help develop instructions for online accounts, electronic bills, device access, and important contacts without placing passwords in an exposed file. Store the instructions securely, tell a trusted person how to locate them, and revisit them after a move, relationship change, major purchase, or significant change in health. Periodic updates keep practical directions aligned with current circumstances and reduce the risk that a well-intended plan becomes difficult to use.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-10 col-xl-8">
+                    <div class="section-wrap reveal">
+                        <h2 class="mb-4 text-center text-capitalize" style="font-weight: 700; color:var(--brand);">
+                            <span class="accent accent-dark">Advice For Unusual Family Holdings</span>
+                        </h2>
+                        <div class="section-inner prose">
+                            <p>Specialized property often requires a plan that goes beyond its purchase price. A vintage collection, a private archive, licensing rights, or a working piece of equipment may depend on specialized knowledge and reliable upkeep. A consultation with brooklyn estate planning lawyer can help identify the people who understand the asset, the records that should travel with it, and the conditions needed to preserve its usefulness. Early conversations with relatives can also clarify whether the priority is continued use, shared access, a future sale, or donation. brooklyn estate planning lawyer may help translate those preferences into practical instructions without assuming that every asset should be handled in the same way.</p>
+                            <p>The practical side deserves equal attention. Specialized appraisals may be needed when market comparisons are scarce, and records should distinguish original cost, condition, provenance, usage rights, and any restrictions on transfer. brooklyn estate planning lawyer can help assess whether a sale, gift, lease, licensing arrangement, or charitable contribution fits the owner's goals. If several relatives will share an asset, a written agreement should address voting rights, expenses, repairs, access schedules, insurance, and a process for resolving disagreements. brooklyn estate planning lawyer can also help identify regulatory, contractual, or cross-border issues before a transaction is announced.</p>
+                            <p>A sound arrangement should remain usable as circumstances change. Assigning a responsible point of contact, storing key records in a secure but accessible place, and scheduling periodic reviews can prevent an unusual asset from becoming a source of confusion. Families may also benefit from documenting the history and meaning of an item, especially when future decision-makers will not have firsthand knowledge. brooklyn estate planning lawyer can help turn those practical details into a durable framework that respects both financial objectives and personal values.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-10 col-xl-8 reveal">
+                  <h2 class="mb-4 text-center text-capitalize" style="font-weight: 700; color:var(--brand);">
+                  <span class="accent accent-dark">
+                  <i class="bi bi-geo-alt" style="margin-right:.5rem;"></i>Polizzotto & Polizzotto</span>
+                  </h2>
+
+                    <div class="mb-4 ratio ratio-16x9">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3028.610030351557!2d-73.9925227!3d40.6164269!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c2451843157917%3A0x1e2129c9e36a534e!2sThe%20Law%20Offices%20of%20Polizzotto%20%26%20Polizzotto%2C%20LLC!5e0!3m2!1sen!2sin!4v1791282476986!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                    </div>
+                    <p class="fw-bold" style="color: #000000;">Polizzotto & Polizzotto</p>
+                    <p style="color: #000000;">6911 18th Ave, Brooklyn, NY 11204, United States</p>
+                    <p style="color: #000000;">718-550-4045</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="text-white bg-dark mt-5">
+        <div class="container py-4 py-lg-5">
+            <div class="row justify-content-center">
+                <div class="col-sm-4 col-md-3 text-center text-lg-start d-flex flex-column mb-4 mb-md-0 reveal">  <h3 class="fs-6 text-white section-title-sm">Polizzotto & Polizzotto</h3>  <ul class="list-unstyled">    <li><a class="link-light footer-link" href="brooklyn-estate-planning-lawyer.html" rel="noopener">Company Website</a></li>    <li><a class="link-light footer-link" href="https://www.polizzotto.com/" rel="noopener">https://www.polizzotto.com/</a></li>    <li><a class="link-light footer-link" href="" rel="noopener"></a></li>  </ul></div><div class="col-sm-4 col-md-3 text-center text-lg-start d-flex flex-column mb-4 mb-md-0 reveal">  <h3 class="fs-6 text-white section-title-sm">Useful Links</h3>  <ul class="list-unstyled">    <li><a class="link-light footer-link" href="" rel="noopener">Counsel For Brooklyn Household Assets</a></li>    <li><a class="link-light footer-link" href="https://www.polizzotto.com/" rel="noopener">Legal Guidance For Borough Homeowners</a></li>    <li><a class="link-light footer-link" href="https://maps.app.goo.gl/TeBEGnYMwbZTG1W27" rel="noopener">Advice For Unusual Family Holdings</a></li>  </ul></div><div class="col-sm-4 col-md-3 text-center text-lg-start d-flex flex-column mb-4 mb-md-0 reveal">  <h3 class="fs-6 text-white section-title-sm">Follow us on Social Media</h3>  <ul class="list-unstyled">    <li><a class="link-light footer-link" href="https://www.linkedin.com/company/polizzotto-&-polizzotto" rel="noopener">LinkedIn</a></li>    <li><a class="link-light footer-link" href="https://www.facebook.com/polizzottolaw/" rel="noopener">Facebook</a></li>    <li><a class="link-light footer-link" href="https://www.instagram.com/polizzottolaw/" rel="noopener">Instagram</a></li>  </ul></div>
+            </div>
+            <div class="mt-4">
+                
+<section class="safe-news-wall" aria-label="Brooklyn, NY, United States">
+  <style>
+    .safe-news-wall { background:#f4f4f6; color:#333; padding:18px 12px 24px; border-radius:2px; }
+    .safe-news-wall h2 { margin:0 0 16px; color:#111; text-align:center; font-family:Arial, sans-serif; font-size:28px; line-height:1.2; font-weight:400; }
+    .safe-news-grid { column-count:4; column-gap:14px; }
+    .safe-news-card { display:inline-block; width:100%; break-inside:avoid; margin:0 0 14px; padding:18px; background:#fff; border:1px solid #ddd; border-radius:4px; color:#333; text-align:left; text-decoration:none; box-sizing:border-box; }
+    .safe-news-card:hover { color:#333; text-decoration:none; box-shadow:0 4px 16px rgba(66,66,66,.16); }
+    .safe-news-card h3 { margin:0 0 14px; color:#333; font-family:Arial, sans-serif; font-size:24px; line-height:1.25; font-weight:700; letter-spacing:0; }
+    .safe-news-card img { display:block; width:100%; height:auto; margin:0 0 14px; object-fit:cover; }
+    .safe-news-card p { margin:0 0 16px; color:#444; font-family:Arial, sans-serif; font-size:18px; line-height:1.55; }
+    .safe-news-meta { color:#8396a8; font-family:Arial, sans-serif; font-size:15px; line-height:1.4; }
+    @media (max-width: 1100px) { .safe-news-grid { column-count:3; } }
+    @media (max-width: 800px) { .safe-news-grid { column-count:2; } }
+    @media (max-width: 560px) { .safe-news-grid { column-count:1; } .safe-news-wall h2 { font-size:24px; } .safe-news-card h3 { font-size:21px; } }
+  </style>
+  <h2>Brooklyn, NY, United States</h2>
+  <div class="safe-news-grid">
+    <a class="safe-news-card" href="https://www.caribbeanlife.com/caribbean-americans-united-skinner-mamdani/" target="_blank" rel="noopener noreferrer"><h3>Caribbean Americans United founder Ernest Skinner applauds Mamdani’s Tax the Rich rally</h3><img src="https://www.caribbeanlife.com/wp-content/uploads/2026/12/IMG_9978-e1796855665384.jpg?quality=51&amp;w=1200&amp;p=q" alt="" loading="lazy" referrerpolicy="no-referrer"><p>&quot;That means increasing income taxes on millionaires by 2% and, for those making more than $2.5 million a year, 3%,&quot; Mamdani said. &quot;It means increasing the</p><div class="safe-news-meta">caribbeanlife.com - 6h</div></a><a class="safe-news-card" href="https://abcnews.com/US/mother-new-york-city-subway-beating-victim-jacky/story?id=138784207" target="_blank" rel="noopener noreferrer"><h3>Mother of New York City subway beating victim &#x27;Jacky&#x27; Liang Jai Cai hasn&#x27;t been told he&#x27;s dead: Family attorney</h3><img src="https://i.abcnewsfe.com/a/fe4ec148-d1a1-4b5d-8e01-0c4b80232111/jacky-liang-memorial-gty-bh-120926_1796832362967_hpMain_16x9.jpg?w=1600" alt="" loading="lazy" referrerpolicy="no-referrer"><p>The mother of New York subway beating victim Liang Jai Cai still hasn&#x27;t been told he&#x27;s dead, the family&#x27;s lawyer said.</p><div class="safe-news-meta">abcnews.com - 12h</div></a><a class="safe-news-card" href="https://www.rockumweb.com/reportes/2925/starset-announce-2027-us-tour-with-set-it-off-anberlin-and-zero-936-supporting-new-revelations-album" target="_blank" rel="noopener noreferrer"><h3>Starset Announce 2027 U.S. Tour With Set It Off, Anberlin and Zero 9:36 Supporting New &#x27;Revelations&#x27; Album</h3><img src="https://www.rockumweb.com/starset-2027-us-tour-set-it-off-anberlin-zero-936.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><p>The cinematic rock band will visit Los Angeles, Chicago, Brooklyn, Nashville, Dallas and other major American cities during its spring headline tour.</p><div class="safe-news-meta">rockumweb.com - 1d</div></a><a class="safe-news-card" href="https://www.rockumweb.com/reportes/2922/beck-announces-16-new-2027-north-american-tour-dates-with-new-york-dallas-las-vegas-and-los-angeles-shows" target="_blank" rel="noopener noreferrer"><h3>Beck Announces 16 New 2027 North American Tour Dates With New York, Dallas, Las Vegas and Los Angeles Shows</h3><img src="https://www.rockumweb.com/beck-2027-ride-lonesome-us-tour-new-york-los-angeles.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><p>The Grammy-winning alternative rock musician extends his Ride Lonesome Tour with 15 U.S. concerts, bringing songs from his acclaimed 2026 album to theaters nationwide.</p><div class="safe-news-meta">rockumweb.com - 1d</div></a><a class="safe-news-card" href="https://www.bigrapidsnews.com/news/article/asian-communities-from-us-to-china-remain-rattled-22571285.php" target="_blank" rel="noopener noreferrer"><h3>Asian communities from US to China remain rattled by deadly attack on Chinese chef in NY subway</h3><img src="https://s.hdnux.com/photos/01/70/11/37/31496151/3/rawImage.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><p>Asian Americans in New York City and beyond are navigating how to channel outrage, horror and anxiety in the wake of the vicious killing of a Chinese immigrant at the hands of three teenagers. Jacky...</p><div class="safe-news-meta">bigrapidsnews.com - 1d</div></a><a class="safe-news-card" href="https://www.nbcnews.com/news/us-news/piecing-together-liang-jie-cais-life-deadly-subway-beating-rcna613578" target="_blank" rel="noopener noreferrer"><h3>Piecing together Liang Jie Cai’s life before his deadly subway beating</h3><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/rockcms/2026-12/261208-golden-bay-restaurant-subway-beating-mn-1433-cb58db.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><p>Restaurant workers who knew the immigrant cook in New York remember a kind colleague.</p><div class="safe-news-meta">nbcnews.com - 1d</div></a><a class="safe-news-card" href="https://abcnews.com/US/trump-joins-national-outcry-justice-2-boys-charged/story?id=138752700" target="_blank" rel="noopener noreferrer"><h3>Trump joins national outcry for justice as 2 boys charged with murder in fatal NYC subway beating</h3><img src="https://i.abcnewsfe.com/a/ed379516-6fa5-494b-9ef9-30101922d341/chef-subway-murder-_1796744488229_hpMain_16x9.jpg?w=1600" alt="" loading="lazy" referrerpolicy="no-referrer"><p>Charges were upgraded to murder against two young suspects in the fatal beating of chef Liang Jie Cai in the New York City subway system.</p><div class="safe-news-meta">abcnews.com - 1d</div></a><a class="safe-news-card" href="https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute" target="_blank" rel="noopener noreferrer"><h3>Chinese chef&#x27;s US death sparks outrage in China as Asian stars pay tribute</h3><img src="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7f%2F60%2F03c3684a48d3800097de3a13b6dd%2Fap26341686091986.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><p>Many expressed concerns about racial discrimination and security in the U.S. Yeoh shared her condolences on Instagram, calling Liang a devoted father.</p><div class="safe-news-meta">npr.org - 1d</div></a><a class="safe-news-card" href="https://www.fox5ny.com/news/new-york-rep-alexandria-ocasio-cortez-launching-2028-us-senate-bid" target="_blank" rel="noopener noreferrer"><h3>New York Rep. Alexandria Ocasio-Cortez launching 2028 US Senate bid</h3><img src="https://images.foxtv.com/static.fox5ny.com/www.fox5ny.com/content/uploads/2026/12/1280/720/gettyimages-2244557240-scaled.jpg?ve=1&amp;tl=1" alt="" loading="lazy" referrerpolicy="no-referrer"><p>New York Rep. Alexandria Ocasio-Cortez announced Tuesday she is running for the U.S. Senate in 2028.</p><div class="safe-news-meta">fox5ny.com - 1d</div></a><a class="safe-news-card" href="https://www.beaconjournal.com/press-release/story/271636/nine-year-old-brooklyn-author-launches-two-childrens-books-including-a-first-for-children-of-correction-officers/" target="_blank" rel="noopener noreferrer"><h3>Akron Beacon Journal: Local News, Politics &amp; Sports in Akron, OH</h3><p>Get the latest breaking news, sports, entertainment and obituaries in Akron, OH from Akron Beacon Journal.</p><div class="safe-news-meta">beaconjournal.com - 1d</div></a><a class="safe-news-card" href="https://www.cnn.com/2026/12/08/us/brooklyn-chef-subway-death-charges" target="_blank" rel="noopener noreferrer"><h3>Teenage boys face murder charges in death of Brooklyn chef. Just years apart in age, their fates could look very different</h3><img src="https://media.cnn.com/api/v1/images/stellar/prod/01-gettyimages-2307850603.JPG?c=16x9&amp;q=w_800,c_fill" alt="" loading="lazy" referrerpolicy="no-referrer"><p>Two teenage boys, ages 13 and 17, face murder charges in the death of a Brooklyn chef who was fatally beaten while riding the subway on Thanksgiving Eve, though New York’s laws regarding youth offenders could dictate dramatically different outcomes for each.</p><div class="safe-news-meta">cnn.com - 1d</div></a><a class="safe-news-card" href="https://www.rockumweb.com/reportes/2915/crowded-house-announce-far-beyond-album-and-2027-us-tour-with-new-york-los-angeles-chicago-and-red-rocks-shows" target="_blank" rel="noopener noreferrer"><h3>Crowded House Announce &#x27;Far Beyond&#x27; Album and 2027 U.S. Tour With New York, Los Angeles, Chicago and Red Rocks Shows</h3><img src="https://www.rockumweb.com/crowded-house-far-beyond-2027-us-tour-new-york-los-angeles.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><p>Neil Finn&#x27;s band will perform its upcoming ninth studio album in full during special two-set concerts across America, followed by additional dates in Canada, the UK and Europe.</p><div class="safe-news-meta">rockumweb.com - 2d</div></a><a class="safe-news-card" href="https://sports.yahoo.com/nba/articles/every-player-california-play-brooklyn-020031516.html" target="_blank" rel="noopener noreferrer"><h3>Every player from California to play for the Brooklyn Nets</h3><img src="https://s.yimg.com/lo/mysterio/api/8b65a3646c3aa3ec215a7f081fc91fb632a37b5d0d892fbd0b027525f33434ce/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnets_wire_usa_today_sports_articles_725%2F464f7a0b54cd6f3118961a7a1712ca57.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><p>Our focus in this article is Ziaire Williams.</p><div class="safe-news-meta">sports.yahoo.com - 2d</div></a><a class="safe-news-card" href="https://news.cgtn.com/news/2026-12-08/Two-teens-charged-with-murder-in-killing-of-Chinese-chef-on-NY-subway-1SHnrIytx28/p.html" target="_blank" rel="noopener noreferrer"><h3>Two teens charged with murder in killing of Chinese chef on NY subway</h3><img src="https://news.cgtn.com/news/2026-12-08/Two-teens-charged-with-murder-in-killing-of-Chinese-chef-on-NY-subway-1SHnrIytx28/img/18f1745522bd4341b68f2745725841d2/18f1745522bd4341b68f2745725841d2-750.png?t=20261208092203435" alt="" loading="lazy" referrerpolicy="no-referrer"><p>A 13-year-old boy was charged with murder on Monday for allegedly beating a Chinese chef to death on a New York subway, in a case that has sparked widespread outrage among the city&#x27;s Asian American community.</p><div class="safe-news-meta">news.cgtn.com - 2d</div></a><a class="safe-news-card" href="https://www.bbc.com/news/articles/cm36grdj5wd5o" target="_blank" rel="noopener noreferrer"><h3>Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder</h3><img src="https://ichef.bbci.co.uk/news/1024/branded_news/bb22/live/9f236e40-f190-11f1-9579-391855c56e75.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><p>Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.</p><div class="safe-news-meta">bbc.com - 2d</div></a><a class="safe-news-card" href="https://www.newsweek.com/how-chinas-responding-to-subway-killing-of-liang-jie-cai-double-standard-12801591" target="_blank" rel="noopener noreferrer"><h3>How China is responding to subway killing of Liang Jiecai—&quot;Double standard&quot;</h3><img src="https://assets.newsweek.com/wp-content/uploads/2026/12/Copy-of-3-2-image-2-1.png?w=1200&amp;crop=1" alt="" loading="lazy" referrerpolicy="no-referrer"><p>China has condemned the killing of Chinese chef Liang Jie Cai in a New York City subway attack.</p><div class="safe-news-meta">newsweek.com - 2d</div></a><a class="safe-news-card" href="https://www.scmp.com/news/us/article/3377198/teen-indicted-murder-new-york-subway-killing-chinese-chef-jacky-liang" target="_blank" rel="noopener noreferrer"><h3>Teen indicted for murder in New York subway killing of Chinese chef Jacky Liang</h3><img src="https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/08/73bead4d-d457-4181-94c3-c0d0cc44a1d4_71b7c39e.jpg?itok=GeT1qkv2&amp;v=1796680758" alt="" loading="lazy" referrerpolicy="no-referrer"><p>Brooklyn prosecutor says current evidence does not support a hate-crime charge, as mayor announces Trump agreed to grant visas for Liang’s family to attend funeral.</p><div class="safe-news-meta">scmp.com - 2d</div></a><a class="safe-news-card" href="https://www.stamfordadvocate.com/news/world/article/a-fatal-new-york-subway-beating-sparks-a-protest-22568326.php" target="_blank" rel="noopener noreferrer"><h3>A 17 year old is indicted on murder charges in the Chinese chef&#x27;s NYC subway beating death</h3><img src="https://s.hdnux.com/photos/01/70/11/20/31495204/3/rawImage.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><p>China&#x27;s government demands that U.S. authorities severely punish the attackers of a Chinese chef who died after being beaten on a New York subway train.</p><div class="safe-news-meta">stamfordadvocate.com - 2d</div></a><a class="safe-news-card" href="https://www.france24.com/en/americas/20261207-three-teens-indicted-over-killing-of-chinese-chef-in-new-york" target="_blank" rel="noopener noreferrer"><h3>Three teens indicted over killing of Chinese chef in New York</h3><img src="https://s.france24.com/media/display/0172a3a2-f283-11f1-b370-dbc46eed09f8/w:1280/p:16x9/2026-12-07T200749Z-1527541098-RC253PAXCUCR-RTRMADP-3-USA-CRIME-NEW-YORK.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><p>New York courts on Monday indicted three teenagers for beating to death a 42-year-old Chinese chef who was travelling on the subway from his work to his Brooklyn home. The incident has sparked mass grief…</p><div class="safe-news-meta">france24.com - 2d</div></a><a class="safe-news-card" href="https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351" target="_blank" rel="noopener noreferrer"><h3>Charges against 17-year-old in subway attack of Brooklyn chef upgraded to murder</h3><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1024-512,f_auto,q_auto:best/rockcms/2026-12/261206-Liang-Jie-Cai-ww-1412-ddd059.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><p>“These are the most serious charges that a defendant can face, even though he’s 17 years old, he’s facing life in jail,” Brooklyn District Attorney Eric Gonzalez said Monday.</p><div class="safe-news-meta">nbcnews.com - 2d</div></a><a class="safe-news-card" href="https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/" target="_blank" rel="noopener noreferrer"><h3>Charges in chef&#x27;s NYC subway beating death upgraded to murder as outrage mounts</h3><img src="https://media.nbcnewyork.com/2026/12/GettyImages-2307850749.jpg?quality=85&amp;strip=all&amp;resize=1200%2C675" alt="" loading="lazy" referrerpolicy="no-referrer"><p>“Jacky” Jie Cai Liang died of blunt force trauma to the head, the city’s medical examiner determined.</p><div class="safe-news-meta">nbcnewyork.com - 2d</div></a><a class="safe-news-card" href="https://nypost.com/2026/12/07/us-news/13k-sign-online-petition-to-remove-softie-judge-from-fatal-subway-beating-of-jie-cai-liang/" target="_blank" rel="noopener noreferrer"><h3>Online petition calls for removal of Brooklyn judge in fatal subway beating of Jie Cai Liang</h3><img src="https://nypost.com/wp-content/uploads/sites/2/2026/12/151318972.jpg?quality=75&amp;strip=all&amp;w=1200" alt="" loading="lazy" referrerpolicy="no-referrer"><div class="safe-news-meta">nypost.com - 2d</div></a><a class="safe-news-card" href="https://www.pbs.org/newshour/nation/deadly-new-york-subway-beating-sparks-a-protest-from-china" target="_blank" rel="noopener noreferrer"><h3>Deadly New York subway beating sparks a protest from China</h3><img src="https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-26T141621Z_1423122376_RC2OVOAFWDMX_RTRMADP_3_USA-THANKSGIVING-PARADE-1024x683.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><p>China&#x27;s government is demanding that U.S. authorities severely punish the children who fatally beat a Chinese chef on a New York subway platform.</p><div class="safe-news-meta">pbs.org - 2d</div></a><a class="safe-news-card" href="https://www.cbc.ca/news/world/new-york-subway-attack-chinese-man-9.7450727" target="_blank" rel="noopener noreferrer"><h3>&#x27;Horrific&#x27; NYC subway attack that left Chinese man dead sparks global outcry</h3><img src="https://i.cbc.ca/ais/b177decc-fcbd-4f8f-b072-395e548814c1,1796658130955/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6588%2C3705%29%3BResize%3D620" alt="" loading="lazy" referrerpolicy="no-referrer"><p>Liang Jie Cai, 42, was on a train in Brooklyn around 9:20 p.m. on Nov. 25 when he was approached and attacked by three people, police said. After suffering severe head trauma, he died on Friday. Police eventually arrested three juveniles: a 17-year-old male, a 15-year-old female and a 12-year-old male.</p><div class="safe-news-meta">cbc.ca - 2d</div></a>
+  </div>
+</section>
+
+            </div>
+        </div>
+    </footer>
+
+    <a id="backToTop" href="#top" class="btn btn-light rounded-pill shadow-sm px-3 py-2" aria-label="Back to top">↑ Top</a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+    document.addEventListener("DOMContentLoaded", function() {
+        var header = document.getElementById("mainHeader");
+        var backToTop = document.getElementById("backToTop");
+        var reveals = document.querySelectorAll('.reveal');
+
+        window.addEventListener("scroll", function() {
+            var scrolled = window.scrollY > 50;
+            header.classList.toggle("scrolled", scrolled);
+            backToTop.style.display = window.scrollY > 600 ? "inline-flex" : "none";
+        });
+
+        if ('IntersectionObserver' in window) {
+            const io = new IntersectionObserver((entries) => {
+                entries.forEach(e => {
+                    if (e.isIntersecting) {
+                        e.target.classList.add('visible');
+                        io.unobserve(e.target);
+                    }
+                });
+            }, { threshold: 0.12 });
+            reveals.forEach(el => io.observe(el));
+        } else {
+            reveals.forEach(el => el.classList.add('visible'));
+        }
+    });
+    </script>
+
+</body>
+</html>
